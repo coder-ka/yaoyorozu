@@ -1,0 +1,3 @@
+[submodule "projects/term"]
+	path = projects/term
+	url = https://github.com/coder-ka/term
