@@ -1,3 +1,6 @@
 [submodule "projects/term"]
 	path = projects/term
 	url = https://github.com/coder-ka/term
+[submodule "projects/people-join"]
+	path = projects/people-join
+	url = https://github.com/CYDASCOM/people-join
