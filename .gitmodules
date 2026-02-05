@@ -10,3 +10,6 @@
 [submodule "projects/yaoyorozu-app"]
 	path = projects/yaoyorozu-app
 	url = https://github.com/coder-ka/yaoyorozu-app
+[submodule "projects/project-1770298714060"]
+	path = projects/project-1770298714060
+	url = https://github.com/coder-ka/project-1770298714060.git
